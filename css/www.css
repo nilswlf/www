@@ -2,12 +2,15 @@
 	font-family: "regular";
 	src: url("./stack-sans-notch-latin-200-normal.ttf") format("truetype");
 	}
+/* Quelle der Schrifft: https://fontsource.org/fonts/stack-sans-notch
+ * Lizenz: https://fontsource.org/fonts/stack-sans-notch/about#license
+ * */
 @font-face {
 	font-family: "header";
-	src: url("./FugazOne-Regular.ttf") format("truetype");
+	src: url("./PoetsenOne-Regular.ttf") format("truetype");
 	}
-/* Quelle der Schrifft: https://fontsource.org/fonts/stack-sans-notch
- * Urheber: https://github.com/DylanYoungKoto/Stack-Sans
+/* Quelle der Schrifft: https://fonts.google.com/specimen/Poetsen+One
+ * Lizenz: https://fonts.google.com/specimen/Poetsen+One/license
  * */
 /*grundlegende einstellungen
  * Farbpallete von  https://www.wada-sanzo-colors.com/combination/classic/278
@@ -18,7 +21,8 @@
   --primary-color: #42533e;
   --sec-bg-color: #793327;
   --sec-color: #f37f94;
-  --my-links-color: #f3a257;
+  --nav-active-links-color: #ebd3a2;
+  --my-links-color: #e2b540;
 }
 
 body {
@@ -109,10 +113,10 @@ h2 {
 	color: var(--primary-bg-color);
 }
 .nav a:hover {
-	color: var(--my-links-color);
+	color: var(--nav-active-links-color);
 }
 .nav a.active {
-	color: var(--my-links-color);
+	color: var(--nav-active-links-color);
 }
 .nav a::after {
 	content: "   |   ";
